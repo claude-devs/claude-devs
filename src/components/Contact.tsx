@@ -39,7 +39,7 @@ export default function Contact() {
               </span>
             </h2>
             <p className="text-gray-600 dark:text-gray-400 text-lg leading-relaxed mb-8">
-              A product to build, a team to extend, or an AI-built app that needs to be
+              A product to build, a team to extend, or a vibe-coded app that needs to be
               made production-ready. We reply within 24 hours.
             </p>
 

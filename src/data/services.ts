@@ -36,11 +36,11 @@ export const services: Service[] = [
     cardHeadline: "MVPs, web apps and platforms, built with Claude Code",
     cardDescription:
       "We start with a short paid discovery and come back with a scope, an architecture and a quote we commit to. Then we build, test and ship. Agent features and MCP integrations are part of the build when the product needs them.",
-    metaTitle: "Product Development with Claude Code | Claude Devs",
+    metaTitle: "Claude Code Agency: Product Development | Claude Devs",
     metaDescription:
-      "MVPs, web apps and platforms built with Claude Code by a senior engineering team. A paid discovery first, then a fixed scope and a quote we commit to.",
-    h1: "Product development with Claude Code",
-    lead: "We build MVPs, web apps and platforms and take them to production. Claude Code does a large share of the typing. Engineers decide what gets built, review every change and answer for the result.",
+      "A Claude Code agency for MVP and product development: web apps and platforms built with Claude Code by a senior team. Paid discovery, then a fixed scope and a quote.",
+    h1: "A Claude Code agency for MVPs, web apps and platforms",
+    lead: "We are an independent Claude Code development team. We build MVPs, web apps and platforms and take them to production. Claude Code does a large share of the typing. Engineers decide what gets built, review every change and answer for the result.",
     fitFor: [
       "Technical founders and CTOs who need a product shipped",
       "Teams that already use Claude and want the build done the same way",
@@ -169,15 +169,15 @@ export const services: Service[] = [
   },
   {
     slug: "ai-code-rescue",
-    name: "AI-Code Rescue",
-    cardHeadline: "Make an AI-built app safe to run in production",
+    name: "Vibe-Coded App Rescue",
+    cardHeadline: "Make a vibe-coded app safe to run in production",
     cardDescription:
       "For products with real users that were built fast with Claude Code, Cursor or a no-code builder. We audit the codebase, fix what blocks production (security, data, tests, deploys) and can stay on for maintenance.",
-    metaTitle: "AI-Code Rescue: Production-Ready AI-Built Apps | Claude Devs",
+    metaTitle: "Vibe-Coded App Rescue for Production | Claude Devs",
     metaDescription:
-      "An audit and a fix sprint for apps built with Claude Code, Cursor or a no-code builder: security, data handling, tests and deployment, then a codebase a team can maintain.",
-    h1: "Make an AI-built app safe to run in production",
-    lead: "Your product was built fast with Claude Code, Cursor or a no-code builder. It has real users, and now it breaks in ways nobody can explain. We audit it, fix what blocks production and leave you with a codebase a team can maintain.",
+      "Vibe code rescue for apps built with Claude Code, Cursor, Lovable or Bolt: an AI code audit, then fixes for security, data, tests and deployment.",
+    h1: "Vibe-coded app rescue: from prototype to production",
+    lead: "Your product was vibe coded: built fast with Claude Code, Cursor, Lovable or a no-code builder. It has real users, and now it breaks in ways nobody can explain. We audit it, fix what blocks production and leave you with a codebase a team can maintain.",
     fitFor: [
       "Founders with real users on an app that was built with AI tools",
       "Teams that inherited an AI-generated codebase with no tests and no documentation",
@@ -232,14 +232,14 @@ export const services: Service[] = [
   },
   {
     slug: "claude-code-rollout",
-    name: "Claude Code Rollout",
-    cardHeadline: "Set up Claude Code across your engineering team",
+    name: "Claude Code for Teams",
+    cardHeadline: "Claude Code training and setup for your engineering team",
     cardDescription:
-      "We configure Claude Code on your own repositories: project instructions, permissions, hooks, MCP connections and review rules. Moving an existing integration from OpenAI to Claude is handled as part of the same work.",
-    metaTitle: "Claude Code Rollout for Engineering Teams | Claude Devs",
+      "We set Claude Code up on your own repositories (project instructions, permissions, hooks, MCP connections, review rules) and train your engineers in hands-on workshops on their own tasks. Moving an integration from OpenAI to Claude is part of the same work.",
+    metaTitle: "Claude Code Training and Setup for Teams | Claude Devs",
     metaDescription:
-      "Claude Code set up on your own repositories: project instructions, permissions, hooks, MCP connections and review rules. By an independent engineering team.",
-    h1: "Claude Code rollout for engineering teams",
+      "Claude Code training and setup for engineering teams: hands-on workshops on your own code, plus project instructions, permissions, hooks and MCP on every repository.",
+    h1: "Claude Code training and setup for engineering teams",
     lead: "Buying seats is the easy part. We set Claude Code up on your own repositories, so the agent works to your standards, your engineers trust its output and your security team knows what it can touch.",
     fitFor: [
       "Engineering leaders rolling Claude Code out to a whole team",
@@ -255,7 +255,7 @@ export const services: Service[] = [
       "Permission settings: what the agent may run without asking",
       "Hooks and review rules, including checks in CI",
       "MCP connections to the internal tools your team actually uses",
-      "Working sessions with your engineers on their own tasks",
+      "Hands-on workshop sessions with your engineers on their own tasks",
       "A short written guide your team can keep extending",
     ],
     steps: [
@@ -288,9 +288,9 @@ export const services: Service[] = [
           "Yes. Moving an integration covers prompts, tool definitions, evaluation and a side by side quality check before the switch. It is scoped as part of the same engagement.",
       },
       {
-        question: "Do you train our engineers?",
+        question: "What does the Claude Code training look like?",
         answer:
-          "We work with them on their own tasks in their own repository, which transfers more than a slide deck. Anthropic also publishes free courses, and we point your team to the ones worth their time.",
+          "Hands-on workshops in your own repository: your engineers work on their real tasks with the setup we built, and we review the results with them. It transfers more than a slide deck. Anthropic also publishes free courses, and we point your team to the ones worth their time.",
       },
       {
         question: "How long does it take?",
