@@ -38,7 +38,7 @@ const projects = [
       "Long reports with charts and tables that stay readable on a phone",
       "New publications added by the group without a developer",
     ],
-    stack: ["Gatsby", "Prismic", "styled-components"],
+    stack: ["WordPress", "Avada", "The Events Calendar", "Algolia"],
   },
   {
     name: "HoundDog.ai",
